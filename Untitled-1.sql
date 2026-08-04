@@ -1,1 +1,0 @@
-select * from prod_edw_b2c.core.customer limit 100 ;
